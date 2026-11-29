@@ -7,7 +7,7 @@ Mi trabajo en **Nube, pieza por pieza**: la infraestructura, la app y la documen
 | `docs/adr/` | Un registro de decisión (ADR) por nivel | Nivel 2 (con el ADR del Nivel 1) |
 | `docs/diseno-de-la-solucion.md` | El documento de diseño que entrego al cliente al final de cada mundo | Fin del Mundo 1 |
 | `infra/` | El código que Archie compuso en cada nivel, exportado | Nivel 2 |
-| `app/` | La app de pedidos que despliega Archie | Nivel 4 |
+| `app/` | La app de la taquería que despliega Archie | Nivel 3 |
 
 ## La arquitectura hoy
 
