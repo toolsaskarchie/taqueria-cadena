@@ -4,6 +4,7 @@ Mi trabajo en **Nube, pieza por pieza**: la infraestructura, la app y la documen
 
 | Carpeta | Qué guarda | Desde cuándo |
 |---|---|---|
+| `AGENTS.md` | Las reglas para tu agente y tu punto de partida: tu agente lo lee solo al empezar cada sesión (Claude Code, por `CLAUDE.md`) | Nivel 2 |
 | `docs/adr/` | Un registro de decisión (ADR) por nivel | Nivel 2 (con el ADR del Nivel 1) |
 | `docs/requisitos.md` | Lo que pidió el cliente, con su estado (cubierto, parcial, pendiente) y el nivel que lo cubre | Nivel 2, actualizado en cada nivel |
 | `docs/diseno-de-la-solucion.md` | El documento de diseño que entrego al cliente al final de cada mundo | Fin del Mundo 1 |
